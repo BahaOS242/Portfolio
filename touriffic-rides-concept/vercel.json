@@ -1,0 +1,13 @@
+{
+ "cleanUrls": false,
+ "rewrites": [
+  {
+   "source": "/img/:path*",
+   "destination": "https://touriffic-rides-photos.vercel.app/img/:path*"
+  },
+  {
+   "source": "/favicon.svg",
+   "destination": "https://touriffic-rides-photos.vercel.app/favicon.svg"
+  }
+ ]
+}
