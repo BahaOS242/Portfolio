@@ -190,3 +190,4 @@ dialog.lightbox::backdrop{background:rgba(0,0,0,.7)}
 dialog.lightbox .grid{display:grid;gap:10px}
 dialog.lightbox img{width:100%;border-radius:12px}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+.listhero .in{padding:96px 5% 64px}.listhero .h1{font-size:clamp(40px,5.4vw,76px)}@media(max-width:700px){.listhero .in{padding:64px 5% 44px}}
